@@ -1,10 +1,10 @@
 {
   "keyId": "eys-main-update-1",
-  "payload": "eyJzZXF1ZW5jZSI6NiwiaXNzdWVkQXQiOjE3OTU2MTE5MDMsImV4cGlyZXNBdCI6MTc5NjIxNjcwMywibGF0ZXN0VmVyc2lvbiI6IjEuNS4zNyIsIm1pbmltdW1TdXBwb3J0ZWRWZXJzaW9uIjoiMS41LjM3IiwiZG93bmxvYWRVcmwiOiJodHRwczovL2dvZmlsZS5pby9kL0dEVXNsdEZVIiwibm90ZXMiOiItIEltcHJvdmVkIHN0YWJpbGl0eSB3aGVuIHJ1bm5pbmcgbXVsdGlwbGUgY2xvbmVzLlxuLSBJbXByb3ZlZCBkaXNjb25uZWN0IGRldGVjdGlvbi4gV2l0aCBBdXRvIFJlY292ZXJ5IGVuYWJsZWQsIGRpc2Nvbm5lY3RlZCBjbG9uZXMgYXV0b21hdGljYWxseSB0cnkgdG8gcmVqb2luIHRoZSBnYW1lLiJ9",
-  "signature": "izfSB6KX_8P3Ry2AqH53eUibyxgzur3tfFdLjM07PPoQ-dLbQOItVtM7thxQHoLYHhCYTIhvDtBrbVtKL2uoUw",
-  "version": "1.5.37",
-  "latestVersion": "1.5.37",
-  "minimumSupportedVersion": "1.5.37",
+  "payload": "eyJzZXF1ZW5jZSI6NywiaXNzdWVkQXQiOjE3OTcxMzM1MjksImV4cGlyZXNBdCI6MTc5NzczODMyOSwibGF0ZXN0VmVyc2lvbiI6IjEuNS41MSIsIm1pbmltdW1TdXBwb3J0ZWRWZXJzaW9uIjoiMS41LjUxIiwiZG93bmxvYWRVcmwiOiJodHRwczovL2dvZmlsZS5pby9kL0dEVXNsdEZVIiwibm90ZXMiOiJTZXNzaW9ucyBMYXlvdXQgJiBTZXR0aW5ncyBTdGF5IFNhdmVkOlxuXHUyMDIyRml4ZWQgR3JpZCBsYXlvdXQsIFByZXZpZXcgcmVmcmVzaCByYXRlLCBDb250cm9sIG1vZGUsIGFuZCBzY3JlZW4gcm90YXRpb24gcmVzZXR0aW5nIHdoZW4gc3dpdGNoaW5nIGJldHdlZW4gRGFzaGJvYXJkLCBTZXR0aW5ncywgYW5kIFNlc3Npb25zLlxuXHUyMDIyU2Vzc2lvbiBzZXR0aW5ncyBub3cgZGlzcGxheSB5b3VyIGN1cnJlbnRseSBhY3RpdmUgR3JpZCBsYXlvdXQgYW5kIFByZXZpZXcgcmVmcmVzaCByYXRlLlxuU2ltcGxlciBDb25uZWN0IENvbnRyb2xzIFNjcmVlbjpcblx1MjAyMlJlZGVzaWduZWQgQ29ubmVjdCBjb250cm9scyB3aXRoIGEgY2xlYW5lciBXaXJlbGVzcyBkZWJ1Z2dpbmcgJiBSb290IGxheW91dCwgY2xlYXJlciBjb25uZWN0aW9uIHN0YXR1cyAoUmVhZHkgLyBDb25uZWN0aW5nIC8gT2ZmbGluZSksIGJldHRlciBsYW5kc2NhcGUgbGF5b3V0LCBhbmQgcXVpY2sgPyBoZWxwIHRpcHMuXG5Nb3JlIFJlbGlhYmxlIFJvYmxveCBDb29raWUgTG9naW46XG5cdTIwMjJJbXByb3ZlZCBjb29raWUgbG9naW4gcmVsaWFiaWxpdHkgd2hlbiBzaWduaW5nIGludG8gbXVsdGlwbGUgaW5zdGFuY2VzLlxuXHUyMDIyTmV3ZXN0IHNhdmVkIGNvb2tpZXMgbm93IGFwcGVhciBhdCB0aGUgdG9wIG9mIHRoZSBTYXZlZCBWYXVsdCwgd2l0aCBjbGVhcmVyIHBlci1pbnN0YW5jZSBsb2dpbiBzdGF0dXMuIn0",
+  "signature": "8mS4ELIHt5dwaYo8-BM8o6oCNxFKsFCN29di_WyTLCTpsp8WgcSHULW9QvT0W-f56RcjzdEZ2gd1BMeAWzEgpg",
+  "version": "1.5.51",
+  "latestVersion": "1.5.51",
+  "minimumSupportedVersion": "1.5.51",
   "downloadUrl": "https://gofile.io/d/GDUsltFU",
-  "notes": "- Improved stability when running multiple clones.\n- Improved disconnect detection. With Auto Recovery enabled, disconnected clones automatically try to rejoin the game."
+  "notes": "Sessions Layout & Settings Stay Saved:\n•Fixed Grid layout, Preview refresh rate, Control mode, and screen rotation resetting when switching between Dashboard, Settings, and Sessions.\n•Session settings now display your currently active Grid layout and Preview refresh rate.\nSimpler Connect Controls Screen:\n•Redesigned Connect controls with a cleaner Wireless debugging & Root layout, clearer connection status (Ready / Connecting / Offline), better landscape layout, and quick ? help tips.\nMore Reliable Roblox Cookie Login:\n•Improved cookie login reliability when signing into multiple instances.\n•Newest saved cookies now appear at the top of the Saved Vault, with clearer per-instance login status."
 }
