@@ -1,10 +1,10 @@
 {
   "keyId": "eys-main-update-1",
-  "payload": "eyJzZXF1ZW5jZSI6OCwiaXNzdWVkQXQiOjE3OTc3MzgzNzQsImV4cGlyZXNBdCI6MTc5ODM0MzE3NCwibGF0ZXN0VmVyc2lvbiI6IjEuNS41NyIsIm1pbmltdW1TdXBwb3J0ZWRWZXJzaW9uIjoiMS41LjU3IiwiZG93bmxvYWRVcmwiOiJodHRwczovL2dvZmlsZS5pby9kL0dEVXNsdEZVIiwibm90ZXMiOiJcdTIwMjIgRml4ZWQgYmxhY2sgc2NyZWVuIC8gXHUyMDFjUHJldmlldyB1bmF2YWlsYWJsZVx1MjAxZCBkdXJpbmcgbXVsdGktY2xvbmUgam9pbnM6IENsb25lcyBubyBsb25nZXIgcmVmcmVzaCB0aGVpciBkaXNwbGF5IG1pZC1qb2luIG9yIHdoaWxlIHJvdGF0aW5nIGludG8gYSBnYW1lLCBwcmV2ZW50aW5nIGJsYWNrIHNjcmVlbnMgd2hlbiBsYXVuY2hpbmcgbXVsdGlwbGUgYWNjb3VudHMgYXQgb25jZS5cblx1MjAyMiBDbGVhcmVyIGxvYWRpbmcgc3RhdHVzOiBTZXNzaW9ucyBub3cgc2hvdyBcdTIwMWNMb2FkaW5nIGdhbWVcdTIwMjZcdTIwMWQgd2hpbGUgZW50ZXJpbmcgYSBzZXJ2ZXIgb3Igcm90YXRpbmcgaW5zdGVhZCBvZiBmbGFzaGluZyBcdTIwMWNQcmV2aWV3IHVuYXZhaWxhYmxlXHUyMDFkLlxuXHUyMDIyIEZpeGVkIEFuZHJvaWQgMTAgUkFNIGxpbWl0OiBQZXItaW5zdGFuY2UgUkFNIGxpbWl0cyAoc3VjaCBhcyA4MDAgTWlCKSBub3cgYXBwbHkgcHJvcGVybHkgb24gQW5kcm9pZCAxMCBkZXZpY2VzIHRoYXQgcHJldmlvdXNseSBmYWlsZWQgdG8gYXR0YWNoLlxuXG5UaXA6IFdoZW4gbGF1bmNoaW5nIDVcdTIwMTM2IGNsb25lcyB0b2dldGhlciwgc2V0dGluZyB0aGUgTGF1bmNoIGludGVydmFsIGluIEF1dG8gUmVjb3ZlcnkgdG8gMjVcdTIwMTMzMHMgaGVscHMgcHJldmVudCBsYWcgYW5kIHNsb3cgam9pbnMuIEFsc28gaWYgeW91IGV4cGVyaWVuY2luZyBjcmFzaGluZyB3aGVuIHRoZSBSYW0gTGltaXQgaXMgb24sIHRyeSB0dXJuaW5nIHRoYXQgb2ZmLiJ9",
-  "signature": "U97mGBHLI5-yLFNuIZsyL8WAx7xWdRfX3m0qJjVefqexErnrhrsn-l0x93Y45XUz7ZXYCnSjUQClvYvdXkxCuA",
-  "version": "1.5.57",
-  "latestVersion": "1.5.57",
-  "minimumSupportedVersion": "1.5.57",
-  "downloadUrl": "https://gofile.io/d/GDUsltFU",
-  "notes": "• Fixed black screen / “Preview unavailable” during multi-clone joins: Clones no longer refresh their display mid-join or while rotating into a game, preventing black screens when launching multiple accounts at once.\n• Clearer loading status: Sessions now show “Loading game…” while entering a server or rotating instead of flashing “Preview unavailable”.\n• Fixed Android 10 RAM limit: Per-instance RAM limits (such as 800 MiB) now apply properly on Android 10 devices that previously failed to attach.\n\nTip: When launching 5–6 clones together, setting the Launch interval in Auto Recovery to 25–30s helps prevent lag and slow joins. Also if you experiencing crashing when the Ram Limit is on, try turning that off."
+  "payload": "eyJzZXF1ZW5jZSI6MTAsImlzc3VlZEF0IjoxNzk4MDkzMjY3LCJleHBpcmVzQXQiOjE3OTg2OTgwNjcsImxhdGVzdFZlcnNpb24iOiIxLjUuODQiLCJtaW5pbXVtU3VwcG9ydGVkVmVyc2lvbiI6IjEuNS44NCIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9nb2ZpbGUuaW8vZC81NXlsZlhleiIsIm5vdGVzIjoiXHUyMDIyIE5ldyBsb29rLCBpbXByb3ZlZCBVSS9VWCwgY2xlYXJlciBTZXNzaW9ucyBwYWdlIGFuZCBzbW9vdGhlciBpbnN0YW5jZXNcblx1MjAyMiBTdGFydCBvbmx5IHRoZSBjbG9uZXMgeW91IHNlbGVjdFxuXHUyMDIyIFJlbW92ZSBtYW55IGRldmljZXMgYXQgb25jZVxuXHUyMDIyIE5vIG1vcmUgbG9uZyB3YWl0IG9uIGEgbmV3IHBob25lIGFmdGVyIGxvZ2dpbmcgb3V0IG9uIGFub3RoZXJcblxuSW5zdGFsbCBpdCBvdmVyIHlvdXIgY3VycmVudCBhcHAuIERvIG5vdCB1bmluc3RhbGwsIG9yIHlvdSB3aWxsIGxvc2UgeW91ciBjbG9uZXMgYW5kIGxvZ2lucy4ifQ",
+  "signature": "YBHvZbo0EZOKBmgs4Jg9hbYmcIdtQgwMITdY8jXanHtRuD14CJErRpO18YWXXWDpnOs9EmM-7u6dj-4hV8wX5w",
+  "version": "1.5.84",
+  "latestVersion": "1.5.84",
+  "minimumSupportedVersion": "1.5.84",
+  "downloadUrl": "https://gofile.io/d/55ylfXez",
+  "notes": "• New look, improved UI/UX, clearer Sessions page and smoother instances\n• Start only the clones you select\n• Remove many devices at once\n• No more long wait on a new phone after logging out on another\n\nInstall it over your current app. Do not uninstall, or you will lose your clones and logins."
 }
